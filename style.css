@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("fonts/schibsted-grotesk.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --fjord: #123a6b;    /* side panel */
+  --ink: #1b2635;      /* text */
+  --link: #1c62b7;
+  --rule: #d5dde7;
+  --page: #ffffff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  display: grid;
+  grid-template-columns: 272px minmax(0, 1fr);
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 "Schibsted Grotesk", system-ui, sans-serif;
+}
+a { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid #eb6834; outline-offset: 3px; }
+
+/* Side panel: the name now, page tabs later */
+.side { background: var(--fjord); color: #fff; padding: 52px 32px; }
+.side h1 { margin: 0; font-size: 3.25rem; line-height: 0.98; font-weight: 700; letter-spacing: -0.035em; position: sticky; top: 52px; }
+.side h1 span { display: block; }
+.side a { color: inherit; text-decoration: none; }
+.side nav { display: grid; gap: 10px; margin-top: 40px; }
+.side nav a[aria-current] { font-weight: 700; }
+.side nav a:hover { text-decoration: underline; }
+
+main { max-width: 860px; padding: 56px 56px 72px; }
+main p { max-width: 68ch; margin: 0 0 1.15em; }
+main .lead { font-size: 1.625rem; line-height: 1.3; font-weight: 500; letter-spacing: -0.015em; max-width: 26em; margin-bottom: 0.9em; }
+
+.projects { margin: 40px 0; border-bottom: 1px solid var(--rule); }
+.projects article {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+  padding: 28px 0;
+  border-top: 1px solid var(--rule);
+}
+.shot img { display: block; width: 100%; height: auto; }
+.projects h2 { margin: 0 0 10px; font-size: 1.5rem; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.projects ul { list-style: none; margin: 0; padding: 0; }
+
+@media (max-width: 860px) {
+  body { display: block; }
+  .side { padding: 28px 24px; }
+  .side h1 { position: static; font-size: 2.25rem; }
+  .side h1 span { display: inline; }
+  .side nav { display: flex; gap: 20px; margin-top: 14px; }
+  main { padding: 32px 24px 56px; }
+}
+@media (max-width: 600px) {
+  main .lead { font-size: 1.4rem; }
+  .projects article { grid-template-columns: 1fr; gap: 16px; }
+}

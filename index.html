@@ -1,38 +1,59 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-GB">
 <head>
-    <title>Amun Govil Lie</title>
-    <meta charset="UTF-8">
-    <style>
-        body { font-family: Arial; max-width: 800px; margin: auto; padding: 40px; }
-        h1 { margin-bottom: 0; }
-        h2 { margin-top: 40px; }
-        a.dashboard-link {
-            font-size: 1.2em;
-            font-weight: bold;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amun Govil Lie</title>
+<meta name="description" content="The personal website of Amun Govil Lie: energy market dashboards and other projects.">
+<meta property="og:title" content="Amun Govil Lie">
+<meta property="og:description" content="Energy market dashboards and other projects.">
+<meta property="og:url" content="https://amun0905.github.io/">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23123a6b'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="side">
+  <h1><a href="./">Amun <span>Govil</span> <span>Lie</span></a></h1>
+  <!-- When there is more than one page, copy this block into every page and move aria-current to the open one.
+  <nav aria-label="Pages">
+    <a href="./" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="blog.html">Blog</a>
+  </nav>
+  -->
+</header>
 
-<h1>Amun Govil Lie</h1>
+<main>
+  <p class="lead">Hello. This is my website, where I will be sharing some things I am up to.</p>
+  <p>Below are two websites I am currently maintaining. The first is a GB power market analysis tool, reporting prices and what set them, and comparing strategies and different sources of battery revenue (updated every half hour). The second tracks the European gas market including storage, LNG, pipeline flows, outages, capacity auctions, trader positions and weather (updated every two hours).</p>
 
-<p>Hi. This is my webpage. Here I will be sharing some of my work.</p>
+  <section class="projects" aria-label="Dashboards">
+    <article>
+      <a class="shot" href="https://amun0905.github.io/gb-power-dash/" tabindex="-1" aria-hidden="true"><img src="img/gb-power.webp" width="872" height="358" alt=""></a>
+      <div>
+        <h2><a href="https://amun0905.github.io/gb-power-dash/">GB power market</a></h2>
+        <ul>
+          <li><a href="https://amun0905.github.io/gb-power-dash/guide.html">Guide</a></li>
+          <li><a href="https://github.com/amun0905/gb-power-dash">Code on GitHub</a></li>
+        </ul>
+      </div>
+    </article>
+    <article>
+      <a class="shot" href="https://amun0905.github.io/eu-gas-dash/" tabindex="-1" aria-hidden="true"><img src="img/eu-gas.webp" width="872" height="492" alt=""></a>
+      <div>
+        <h2><a href="https://amun0905.github.io/eu-gas-dash/">European gas market</a></h2>
+        <ul>
+          <li><a href="https://amun0905.github.io/eu-gas-dash/guide.html">Guide</a></li>
+          <li><a href="https://github.com/amun0905/eu-gas-dash">Code on GitHub</a></li>
+        </ul>
+      </div>
+    </article>
+  </section>
 
-<h2>European Gas Storage Dashboard</h2>
-
-<p>
-    First up, a dashboard with data for European gas storage levels,
-    using the AGSI API.
-</p>
-
-<p>
-    <a class="dashboard-link"
-       href="https://dweyts5rpqhof44uvw5tgr.streamlit.app/"
-       target="_blank">
-        EU Gas Storage Dashboard
-    </a>
-</p>
-
+  <p>Both dashboards include a tab called "Guide" which guides through different concepts and data shown in the dashboard. The <a href="https://amun0905.github.io/gb-power-dash/guide.html">power market guide</a> builds on my experience as an intraday power trader at Statkraft, and the <a href="https://amun0905.github.io/eu-gas-dash/guide.html">gas market guide</a> builds on my experience as a gas market reporter at ICIS.</p>
+  <p>Both dashboards are a hobby I have developed alongside my full-time job as a first-year PhD student at UCL, working on integrating life cycle assessments and planetary boundaries into the UK TIMES energy system model.</p>
+  <p>Stay tuned!</p>
+</main>
 </body>
 </html>
